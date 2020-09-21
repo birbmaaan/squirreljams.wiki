@@ -1,1 +1,1 @@
-Welcome to the squirreljams wiki!
+Welcome to the Squirrel Jams wiki!
